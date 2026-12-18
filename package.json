@@ -3,7 +3,7 @@
   "displayName": "WinCC OA Script Actions",
   "description": "Execute WinCC OA CTRL scripts directly from VS Code",
   "version": "2.2.0",
-  "publisher": "RichardJanisch",
+  "publisher": "winccoa-tools-pack",
   "repository": {
     "type": "git",
     "url": "https://github.com/winccoa-tools-pack/vscode-winccoa-scriptactions"
