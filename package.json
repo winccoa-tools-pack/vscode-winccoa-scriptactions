@@ -273,7 +273,7 @@
     "@vscode/vsce": "^3.7.1",
     "eslint": "^8.50.0",
     "glob": "^13.0.0",
-    "markdownlint-cli": "^0.48.0",
+    "markdownlint-cli": "^0.50.1",
     "mocha": "^11.7.5",
     "prettier": "^2.8.8",
     "typescript": "^5.2.0"
