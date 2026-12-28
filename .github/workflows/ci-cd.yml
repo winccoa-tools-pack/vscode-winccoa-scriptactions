@@ -41,4 +41,4 @@ jobs:
       pull-requests: write
     uses: winccoa-tools-pack/.github/.github/workflows/reusable-limited-tests-notice.yml@main
     with:
-      integration_command: npm run test:integration
+      integration_command: ""

@@ -280,7 +280,7 @@ async function setupCoreExtensionIntegration() {
     }
 }
 
-async function executeScript(
+export async function executeScript(
     uri: vscode.Uri,
     args?: string,
     withEventConnection: boolean = false,
@@ -516,7 +516,7 @@ async function getScriptConfig(): Promise<ScriptConfig | null> {
     };
 }
 
-function buildExecutionCommand(
+export function buildExecutionCommand(
     scriptPath: string,
     config: ScriptConfig,
     args?: string,
